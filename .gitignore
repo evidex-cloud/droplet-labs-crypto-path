@@ -1,0 +1,25 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local tooling / preview config
+.claude/
+
+# Logs & temp
+*.log
+.cache/
+tmp/
+
+# research notes, glossary drafts, legacy raw material (not published)
+_research/
+content/glossary-proposals/
+node_modules/
